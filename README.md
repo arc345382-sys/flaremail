@@ -104,3 +104,4 @@ npx --yes pnpm@10.34.5 build:pages
 FlareMail 自身源码采用 [MIT](LICENSE)，完整分发物整体按 **AGPL-3.0-or-later** 提供，见[第三方通知](THIRD-PARTY-NOTICES.md)。
 
 FlareMail 是一方产品之一，维护者将其作为日常主力邮箱使用。
+test
